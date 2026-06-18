@@ -15,8 +15,6 @@ def get_result(query, similar_result=3):
   return result
 user_query = input("Enter your question: ")
 result = get_result(user_query)
-print("Retrieved results from Pinecone:", result)
-
 mylist = []
 for i in range(len(result["matches"])):
   value = result["matches"][i]['id']

@@ -8,8 +8,6 @@ collection = db["documents"]
 
 embedding_model = SentenceTransformer('all-MiniLM-L6-v2')
 index_dimension = pc.describe_index("rag").dimension
-
-
 cursor = collection.watch(full_document='updateLookup')
 print("Change stream is now open.")
 while True:
