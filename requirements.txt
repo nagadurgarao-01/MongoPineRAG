@@ -1,0 +1,8 @@
+pymongo
+python-dotenv
+pinecone
+transformers
+pypdf
+sentence-transformers
+pandas
+langchain-google-genai
